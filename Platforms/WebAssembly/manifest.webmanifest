@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "Store_Management_Uno_App",
+  "display": "standalone",
+  "name": "Store_Management_Uno_App",
+  "short_name": "Store_Management_Uno_App",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
